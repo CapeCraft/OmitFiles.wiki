@@ -1,4 +1,4 @@
-This is a consolidation of weird edge cases and how to handle them with OmotFiles. If you find one that is not covered here create a GitHub issue and we can help you with it and add the solution to this page. 
+This is a consolidation of weird edge cases and how to handle them with OmitFiles. If you find one that is not covered here create a GitHub issue and we can help you with it and add the solution to this page. 
 
 # Key value shows up elsewhere in the document.
 The key value is what you are trying to hide from the file before committing it. It may be the case that the value shows up elsewhere in your document. If you are trying to hide the value then it's probably a better idea to change it to something more unique, but if you are unable to or don't want to then there is a small workaround.
