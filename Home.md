@@ -1,0 +1,2 @@
+Welcome to the OmitFiles wiki!
+OmitFiles is a simple program built to clear private tokens and passwords from poorly setup configuration files. Designed for Minecraft Spigot plugins that store your tokens in plain text alongside the other configuration settings that you might want to use in version control.
