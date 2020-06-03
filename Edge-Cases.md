@@ -7,7 +7,7 @@ If the key is part of a file like YAML or JSON then the easiest way to hide just
 If we look at the below YAML excerpt:
 ```
 ForcedLanguage: none
-Experiment_JdbcAccountLinkBackend: "jdbc:mysql://localhost:3306/capecraft?useSSL=false"
+Experiment_JdbcAccountLinkBackend: "jdbc:mysql://localhost:3306/ServerName?useSSL=false"
 Experiment_JdbcTablePrefix: "discord"
 Experiment_JdbcUsername: "ServerName"
 Experiment_JdbcPassword: "oHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGh"
