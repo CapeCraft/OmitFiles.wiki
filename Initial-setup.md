@@ -10,17 +10,17 @@ Now that you have your git repo setup we need to get all of the tokens that need
 [{
 		"file": "plugins/DiscordSRV/config.yml",
 		"filter": "%token%",
-		"key": "NDc3NTkzNjMwNTQ3MjQ3MTE2.Xi6srQ.0yyReQPal6mrFHB5-WV5YuK-wiA"
+		"key": "oHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGh"
 	},
 	{
 		"file": "plugins/DiscordSRV/config.yml",
 		"filter": "%password%",
-		"key": "LGjJtjVAb3UPdVgmabFB8ALV2luAT0lxIAKrPa9FqeTUMhWgoo"
+		"key": "oHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGhoHrRpWTzSbVgMJvLDNGh"
 	},
 	{
 		"file": "plugins/DiscordSRV/config.yml",
 		"filter": "Experiment_JdbcUsername: \"%Username%\"",
-		"key": "Experiment_JdbcUsername: \"capecraft\""
+		"key": "Experiment_JdbcUsername: \"ServerName\""
 	}
 ]
 ```
